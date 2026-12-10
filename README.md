@@ -53,7 +53,7 @@ I am interested in connecting technical security findings with business risk, re
 
 This portfolio is under development. The following areas describe planned projects, not completed deliverables.
 
-- [ ] **Offensive Security** — Authorized lab reports and lessons learned
+- **[Offensive Security](https://github.com/manudrei/offensive-security)** — Repository initialized; lab reports pending
 - [ ] **Defensive Security** — Detection rules, synthetic log analysis and incident response playbooks
 - [ ] **Security Governance** — Risk assessment and compliance templates
 - [ ] **Cloud Security** — Reference architectures and security assessments
