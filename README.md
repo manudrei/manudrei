@@ -35,13 +35,6 @@ I am interested in connecting technical security findings with business risk, re
 | Offensive Security | Authorized security labs, penetration testing methodology and reporting |
 | Security Automation & AI | Defensive automation and AI security research |
 
-## Technical environment
-
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-0D1117?style=flat-square&logo=kalilinux&logoColor=557C94)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-0D1117?style=flat-square&logo=googlecloud&logoColor=4285F4)
-![GitLab](https://img.shields.io/badge/GitLab-0D1117?style=flat-square&logo=gitlab&logoColor=FC6D26)
-
 ## Current learning path
 
 - HTB Academy — Certified Penetration Testing Specialist (CPTS) learning path
@@ -51,11 +44,11 @@ I am interested in connecting technical security findings with business risk, re
 
 ## Portfolio roadmap
 
-This portfolio is under development. The following areas describe planned projects, not completed deliverables.
+Published projects are linked below. Unchecked areas are planned.
 
 - **[Offensive Security](https://github.com/manudrei/offensive-security)** — Repository initialized; lab reports pending
 - [ ] **Defensive Security** — Detection rules, synthetic log analysis and incident response playbooks
-- [ ] **Security Governance** — Risk assessment and compliance templates
+- **[Security Governance](https://github.com/manudrei/security-governance)** — Worked dispatch continuity assessment with evidence, findings and management decisions
 - [ ] **Cloud Security** — Reference architectures and security assessments
 - [ ] **Security Automation** — Defensive tools and documented workflows
 
